@@ -1,3 +1,5 @@
+![ClawSecure -- The Integrity Layer for AI Agent Skills and Workflows. Security scanner, free developer tools, and AI-powered runtime monitoring.](clawsecure-org-banner.png)
+
 ## ClawSecure
 
 **The Integrity Layer for AI Agent Skills and Workflows**
