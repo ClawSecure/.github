@@ -2,7 +2,7 @@
 
 **The Integrity Layer for AI Agent Skills and Workflows**
 
-ClawSecure builds the most secure AI agent developer tools on the market. We audit 3,000+ OpenClaw agent skills, provide 24/7 Watchtower monitoring, and ship free, open-source tools that fix the everyday problems of working with AI agents.
+ClawSecure builds the most secure AI agent developer tools on the market. We audit 3,000+ OpenClaw agent skills, provide AI-powered runtime monitoring and 24/7 Watchtower monitoring, and ship free, open-source tools that fix the everyday problems of working with AI agents.
 
 ### 🔧 Free OpenClaw Developer Tools
 
